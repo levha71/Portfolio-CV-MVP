@@ -1,0 +1,16 @@
+# Locally exported from Minivision 2.7_80x80_MiniFASNetV2.pth.
+# Frame-only PAD evidence; no temporal replay claim or calibrated threshold.
+# Bind the local ONNX file, SHA-256 and rights-review reference at runtime.
+profile_id: minifasnetv2_2p7
+version: 0.1.0
+status: experimental
+input_size: [80, 80]
+color_order: BGR
+channel_mean: [0.0, 0.0, 0.0]
+pixel_scale: 1.0
+crop_scale: 2.7
+crop_policy: minivision_shift
+output_dimensions: 3
+bona_fide_index: 1
+output_kind: logits
+max_model_bytes: 5000000

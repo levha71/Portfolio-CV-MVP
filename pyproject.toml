@@ -1,0 +1,7 @@
+[project]
+name = "Portfolio-CV-MVP"
+version = "0.1.0"
+description = "Local computer vision portfolio demonstration MVP"
+requires-python = ">=3.12"
+[tool.pytest.ini_options]
+testpaths = ["tests"]

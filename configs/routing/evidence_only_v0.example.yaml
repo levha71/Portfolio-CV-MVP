@@ -1,0 +1,6 @@
+# Experimental router: all outcomes remain not_evaluable until calibration.
+profile_id: evidence_only_v0
+version: 0.1.0
+status: experimental
+mode: evidence_only
+min_selected_frames: 5

@@ -1,0 +1,46 @@
+# Стартовый профиль качества видео (ТЗ раздел 5.4).
+# ЭТО НЕ доказанные пороги модели: каждый параметр калибруется на
+# representative test set и фиксируется в этой версионируемой конфигурации.
+profile_id: video_quality_v1
+version: 0.1.0
+status: draft
+
+resolution:
+  min_width: 640
+  min_height: 480
+  # Проверяется фактическое разрешение декодированного видео, а не заявленное клиентом.
+
+frame_rate:
+  target_fps: 15
+  # Проверять фактическую частоту и долю пропусков кадров.
+
+duration_seconds:
+  min: 5
+  max: 10
+  # Слишком короткий поток => not_evaluable (ТЗ раздел 5.6).
+
+face_presence:
+  min_ratio: 0.80
+  # Доля кадров с валидной детекцией лица.
+
+head_pose_deg:
+  max_abs_yaw: 25
+  max_abs_pitch: 20
+  max_abs_roll: 15
+  # Метод оценки углов фиксируется в config (ТЗ раздел 5.4).
+
+blur:
+  method: variance_of_laplacian
+  # Пример max_variance = 35 из ТЗ НЕ является общим правилом; порог калибруется.
+  threshold: null
+  calibration_ref: null
+
+lighting:
+  # lux без датчика не используется; validated proxy quality score или
+  # calibrated luminance (ТЗ раздел 5.4).
+  proxy_score: null
+  calibration_ref: null
+
+occlusion:
+  max_ratio: 0.10
+  # Отдельно тестировать очки, маски, волосы, частичные перекрытия.

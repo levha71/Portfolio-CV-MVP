@@ -1,0 +1,11 @@
+# Illustrative preprocessing only: verify against the selected model before use.
+# Model path, SHA-256 and rights review are supplied locally and never stored here.
+profile_id: encoder_onnx_v0
+version: 0.1.0
+status: experimental
+input_size: [112, 112]
+output_dimensions: 512
+color_order: RGB
+channel_mean: [127.5, 127.5, 127.5]
+pixel_scale: 0.0078125
+max_model_bytes: 500000000

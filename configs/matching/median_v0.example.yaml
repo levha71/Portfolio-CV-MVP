@@ -1,0 +1,10 @@
+# Experimental score aggregation only; no biometric decision threshold.
+profile_id: median_v0
+version: 0.1.0
+status: experimental
+metric: cosine_similarity
+method: median
+min_frames: 5
+max_frames: 5
+max_dimensions: 4096
+threshold: null

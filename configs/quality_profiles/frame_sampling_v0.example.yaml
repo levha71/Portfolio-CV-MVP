@@ -1,0 +1,10 @@
+# Technical resource budget for V0, not a validated biometric operating point.
+profile_id: frame_sampling_v0
+version: 0.1.0
+status: experimental
+interval_seconds: 0.5
+max_candidates: 16
+video_limits:
+  max_bytes: 100000000
+  max_frame_pixels: 2073600
+  max_duration_seconds: 60

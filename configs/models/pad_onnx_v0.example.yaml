@@ -1,0 +1,14 @@
+# Illustrative spatial face-crop PAD preprocessing only; no replay detection.
+# Verify all parameters and rights against the selected model before use.
+profile_id: pad_onnx_v0
+version: 0.1.0
+status: experimental
+input_size: [80, 80]
+color_order: RGB
+channel_mean: [0.0, 0.0, 0.0]
+pixel_scale: 0.00392156862745098
+crop_scale: 1.5
+output_dimensions: 2
+bona_fide_index: 1
+output_kind: logits
+max_model_bytes: 500000000

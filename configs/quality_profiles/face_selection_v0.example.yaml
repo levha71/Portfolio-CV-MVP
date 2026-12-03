@@ -1,0 +1,14 @@
+# Experimental V0b face candidates. Null thresholds are measured, not enforced.
+# This does not establish identity, track continuity, occlusion, or PAD.
+profile_id: face_selection_v0
+version: 0.1.0
+status: experimental
+max_selected: 5
+min_spacing_seconds: 0.5
+thresholds:
+  min_face_edge_px: null
+  min_detection_confidence: null
+  min_blur_variance: null
+  min_luminance: null
+  max_luminance: null
+  max_abs_roll_degrees: null

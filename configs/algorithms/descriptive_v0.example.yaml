@@ -1,0 +1,52 @@
+# Профиль расчёта descriptive_v0 (ТЗ раздел 6.2): включён по умолчанию,
+# clinical claim не создаёт. Candidate_health_id_v1 выключен по умолчанию.
+algorithm_id: descriptive_v0
+version: 0.1.0
+status: enabled_by_default
+intended_use: research_only
+out_of_scope:
+  - diagnosis
+  - treatment
+  - clearance_decision
+
+features:
+  hBody:
+    - heart_rate
+    - blood_pressure_systolic
+    - blood_pressure_diastolic
+    - temperature
+    - spo2
+  hMental:
+    # Только validated adapter и отдельный clinical/research protocol.
+    - adequacy_score
+    - speech_coherence
+    - pupil_reaction
+  hSocial:
+    # Не входит в default health score; хранится как context feature.
+    - examination_regularity
+    - missed_examinations
+
+candidate_health_id_v1:
+  enabled: false
+  formula: "0.60 * hBody + 0.25 * hMental + 0.15 * hSocial"
+  weights:
+    hBody: 0.60
+    hMental: 0.25
+    hSocial: 0.15
+  # Веса — исследовательская гипотеза (ТЗ раздел 6.4). Если hSocial выключен,
+  # вес молча НЕ перераспределяется: новый config profile + новый validation report.
+
+completeness:
+  min_for_candidate_profile: 0.70
+  # Ниже порога candidate profile = not_evaluable (ТЗ раздел 6.6).
+
+baseline:
+  window_days: 90
+  min_points: 5
+  exploratory_max_points: 9
+  method: median_mad
+  # Текущая точка никогда не входит в свой собственный baseline (ТЗ раздел 6.8).
+
+safety_override:
+  enabled: true
+  # Critical safety flag не компенсируется высоким score (ТЗ раздел 6.7).
