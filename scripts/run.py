@@ -18,7 +18,7 @@ if len(sys.argv)>1 and sys.argv[1]=="stop":
     check=subprocess.run(["powershell","-NoProfile","-Command",f"$p=Get-CimInstance Win32_Process -Filter 'ProcessId = {int(data['pid'])}'; if($p){{$p | Select-Object ExecutablePath,CommandLine | ConvertTo-Json -Compress}}"],capture_output=True,text=True)
     try: proc=json.loads(check.stdout)
     except Exception: proc={}
-    if str(ROOT/"runtime/python.exe").replace('/','\\').lower()!=str(proc.get("ExecutablePath","")).lower() or "app.main:app" not in proc.get("CommandLine",""):
+    if str(proc.get("ExecutablePath","")).lower() not in {str(ROOT/"runtime/python.exe").lower(),str(ROOT/".venv/Scripts/python.exe").lower()} or "app.main:app" not in proc.get("CommandLine",""):
         print("Portfolio-CV-MVP: process not owned or already stopped; no process killed.");sys.exit(1)
     subprocess.run(["taskkill","/PID",str(data['pid']),"/T","/F"],check=True)
     PIDFILE.unlink(missing_ok=True);print("Portfolio-CV-MVP stopped.");sys.exit(0)

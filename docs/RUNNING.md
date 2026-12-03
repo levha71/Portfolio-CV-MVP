@@ -20,12 +20,12 @@ Python 3.12 и его зависимости уже находятся внут�
 
 ## Подготовка после будущего клонирования
 
-Публичного remote пока нет. В Git не входят weights и runtime.
+Удалённый репозиторий: https://github.com/levha71/Portfolio-CV-MVP. В Git не входят weights и runtime.
 Для другой установки: Python 3.12 x64 → python -m venv .venv →
 .venv\Scripts\python -m pip install -r requirements-local-lock.txt.
 Получите разрешённые веса самостоятельно и положите в models, сверив docs/models.json.
 Запуск из корня: .venv\Scripts\python -m uvicorn app.main:app --host 127.0.0.1 --port 8020.
-BAT предназначены для подготовленного runtime; при использовании venv используйте указанную команду.
+BAT автоматически выбирают runtime/python.exe готовой локальной сборки или .venv/Scripts/python.exe после SETUP_PORTFOLIO_CV_MVP.bat.
 
 Пересборка frontend: Node.js 22+; cd frontend-source; npm install; npm run build.
 Зависимости frontend указаны точными версиями; подготовленные frontend-файлы уже входят в Git.
