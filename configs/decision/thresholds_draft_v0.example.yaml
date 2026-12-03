@@ -1,0 +1,14 @@
+# Local matching pilot from 23 confirmed same and 22 confirmed different pairs.
+# PAD 0.10 is a provisional internal MVP value from bona fide-only local observations.
+# It is not spoof-calibrated or production validated.
+profile_id: ukz17_decision_thresholds
+version: 0.5.0
+status: draft
+matching_reject_below: 0.27
+matching_accept_at_or_above: 0.32
+pad_bona_fide_at_or_above: 0.1
+min_blur_variance: 40.0
+min_face_edge_px: 64
+min_detection_confidence: 0.6
+frames_for_analysis: 5
+candidate_frames: 16

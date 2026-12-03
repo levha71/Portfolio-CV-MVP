@@ -1,0 +1,8 @@
+# Experimental PAD adapter budget; no model or validated threshold is supplied.
+profile_id: pad_v0
+version: 0.1.0
+status: experimental
+score_semantics: higher_is_more_bona_fide
+min_frames: 5
+max_frames: 16
+bona_fide_threshold: null

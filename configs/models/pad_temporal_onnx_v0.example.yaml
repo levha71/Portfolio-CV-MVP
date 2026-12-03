@@ -1,0 +1,19 @@
+# Illustrative sequence PAD interface only; no trained replay detector or threshold.
+# Verify temporal sampling, preprocessing, output semantics and rights for real weights.
+profile_id: pad_temporal_onnx_v0
+version: 0.2.0
+status: experimental
+input_size: [80, 80]
+frame_count: 6
+min_gap_seconds: 0.25
+max_gap_seconds: 0.75
+color_order: RGB
+channel_mean: [0.0, 0.0, 0.0]
+pixel_scale: 0.00392156862745098
+crop_scale: 1.5
+output_dimensions: 2
+bona_fide_index: 1
+output_kind: logits
+max_model_bytes: 500000000
+
+

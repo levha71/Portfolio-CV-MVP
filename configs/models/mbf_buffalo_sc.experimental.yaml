@@ -1,0 +1,11 @@
+# Official buffalo_sc MBF; public pretrained weight is research-only.
+# Reference and video must use the same verified local file and profile.
+profile_id: mbf_buffalo_sc
+version: 0.1.0
+status: experimental
+input_size: [112, 112]
+output_dimensions: 512
+color_order: RGB
+channel_mean: [127.5, 127.5, 127.5]
+pixel_scale: 0.00784313725490196
+max_model_bytes: 20000000

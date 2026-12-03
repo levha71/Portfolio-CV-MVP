@@ -1,0 +1,6 @@
+# Separate bounded PAD window; illustrative cadence until model validation.
+profile_id: temporal_sampling_v0
+version: 0.1.0
+status: experimental
+frame_count: 6
+interval_seconds: 0.5

@@ -1,0 +1,26 @@
+# Политика хранения по умолчанию (ТЗ раздел 9.3). Изменение любого пункта —
+# только письменное решение оператора данных + новая privacy policy.
+policy_id: default_research_v0
+version: 0.1.0
+
+raw_video:
+  store: false
+  temporary_review_buffer_max_hours: 24
+
+reference_image:
+  copy_into_service: false
+
+face_embeddings:
+  store: false
+
+health_events:
+  # Срок определяется целью исследования и approved retention schedule;
+  # бессрочно без основания не хранить.
+  retention_days: null
+
+results_and_evidence:
+  keep_minimal_necessary: true
+
+audit_log:
+  append_only: true
+  # Удаление/архивирование только по утверждённой процедуре.

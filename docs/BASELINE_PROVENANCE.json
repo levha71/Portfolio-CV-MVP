@@ -1,0 +1,241 @@
+{
+  "baseline_commit": "bf037873bd24daa2f67f01d2366a9c14f1db1b27",
+  "unchanged_files": [
+    {
+      "file": "app/contours/identity/__init__.py",
+      "sha256": "c3a2b069ba87e985daea760629193817a6f1f4ceb96a3240f0d4d245edf60384"
+    },
+    {
+      "file": "app/contours/identity/benchmark_capture.py",
+      "sha256": "4b9678c34dec2c44936dc046db5398fba9785372e4293d991e769897a98a8987"
+    },
+    {
+      "file": "app/contours/identity/benchmark_export.py",
+      "sha256": "b9205853c63cf8204b9db0a2680da1663959ab1c6d29f5b83d9858d75ca0f7e0"
+    },
+    {
+      "file": "app/contours/identity/benchmark_metrics.py",
+      "sha256": "64307b4a012106ebe8e3f54946c781e368670f7bc8ef2b8cab21d5b1e6f1c4f3"
+    },
+    {
+      "file": "app/contours/identity/benchmark_protocol.py",
+      "sha256": "dd06573d11eed0979279e903e402aae564b7815daf447b223db48df6257ee896"
+    },
+    {
+      "file": "app/contours/identity/benchmark_report.py",
+      "sha256": "4419bee0aa230c608046f5ce53855ea5661ebf604996538a06b8fd769e45944c"
+    },
+    {
+      "file": "app/contours/identity/benchmark_workflow.py",
+      "sha256": "36e40b334b43d5c7e27d3f6abead19649b71fc86002a15cd3d6ce3653199bf9e"
+    },
+    {
+      "file": "app/contours/identity/cluster_bootstrap.py",
+      "sha256": "6608e91c5f74b3238898054c4eb0c41a3d53e42eb03c032ec14570d65844917d"
+    },
+    {
+      "file": "app/contours/identity/decision.py",
+      "sha256": "f38399e76e04650b2481e3131dc4669a848a7be633d1e0bf2fe024fae96e0628"
+    },
+    {
+      "file": "app/contours/identity/decision_config.py",
+      "sha256": "50786856e3ebe9d625513c773a11e21e893da7390cb0f72723fd9a42dee10d38"
+    },
+    {
+      "file": "app/contours/identity/decision_thresholds.py",
+      "sha256": "c643f9e1e7237d6b66a77846c5f07413b79ae399fae5e1182f1cb2532c20b2ec"
+    },
+    {
+      "file": "app/contours/identity/encoder_config.py",
+      "sha256": "52f2962eca80e0ed2330406039be946305962dd6b66f5aaf681ac83d5242df7a"
+    },
+    {
+      "file": "app/contours/identity/face_candidates.py",
+      "sha256": "96ebf9c29b5fc2aa5c319da615740df7492b3501ec2c1918b5238376e9710fb4"
+    },
+    {
+      "file": "app/contours/identity/face_encoder.py",
+      "sha256": "3d5d0f75689cb4a530160eaee81830457f98f209b7ce852becedd7a7a557ef73"
+    },
+    {
+      "file": "app/contours/identity/face_geometry.py",
+      "sha256": "7bd0e15cf48780b0fe6e8ad7f832a2feff716fb0b60ba38021534758469373c7"
+    },
+    {
+      "file": "app/contours/identity/face_selection_config.py",
+      "sha256": "740897b3306a6d1c244c3d38ce1f2cad745fa3c1cc66c4335ec122d7695069ea"
+    },
+    {
+      "file": "app/contours/identity/frame_sampler.py",
+      "sha256": "41a1a198dd4391d544294f443d26cd6772b816ae420a67c8eb5f5d61f454c1f9"
+    },
+    {
+      "file": "app/contours/identity/implementation_digest.py",
+      "sha256": "c72043bbca4ec9625328eae919572306bf91765a97d8eeb09e689f7158a0e420"
+    },
+    {
+      "file": "app/contours/identity/local_file.py",
+      "sha256": "c79ce401973c2a23c29a2b1c348943b8eb7a2b01ff0e51461937bfdaf48a70e9"
+    },
+    {
+      "file": "app/contours/identity/matching_config.py",
+      "sha256": "56bc4a3318e65f04e9ab3cb6b7d2ee6181180d7cf258da2881508797a70b3d55"
+    },
+    {
+      "file": "app/contours/identity/onnx_face_encoder.py",
+      "sha256": "780363f2a77cc85fc34218f0c63e84e81f634d44d92e874a1667afb0bc83fd50"
+    },
+    {
+      "file": "app/contours/identity/onnx_pad.py",
+      "sha256": "5cf60c9818bc3dd6551f2e253589b9d76b12f8389c7ace08c3dc60c3db8271cc"
+    },
+    {
+      "file": "app/contours/identity/onnx_pad_config.py",
+      "sha256": "140064bd1fd3822940e631731ecbf5832bd3cde391ce70a7198c0a6f444834f6"
+    },
+    {
+      "file": "app/contours/identity/onnx_temporal_pad.py",
+      "sha256": "2eef4de684342409b504d139c7480c5c3a5817d1d545901e1049c9059dc1610c"
+    },
+    {
+      "file": "app/contours/identity/onnx_temporal_pad_config.py",
+      "sha256": "dd7a69b124bc557d77c2f2fa529c8090f43b1b4d1fb6a94ec19e6d6d903cac26"
+    },
+    {
+      "file": "app/contours/identity/pad.py",
+      "sha256": "66abaf3b61ee2f13d5313463b871c68a3a7c7f50129da6c55ec0a89eba6b46e3"
+    },
+    {
+      "file": "app/contours/identity/pad_config.py",
+      "sha256": "904b470f0fc7ad6b7109c16000afff5c1746d55823b62d66c7dce726440939f2"
+    },
+    {
+      "file": "app/contours/identity/pipeline.py",
+      "sha256": "b43b72be730175cea29b0ff1053e2d946ac7fd66d8202ee392dd064c708bccff"
+    },
+    {
+      "file": "app/contours/identity/pipeline_latency.py",
+      "sha256": "b9c2d4195cb34d0345d2cd5c2c94dc17c6313ec70e75a42f418232cbeb87c912"
+    },
+    {
+      "file": "app/contours/identity/reference_face.py",
+      "sha256": "c7ae0a2c2fba664d65c7622e9e664df3afdce86596872cd26a0481f554ce0ced"
+    },
+    {
+      "file": "app/contours/identity/reference_image_decoder.py",
+      "sha256": "23b4c2d8223e34ea129d80cc7f18c99e4beb27ab4ba4bf3ccf8176847dc4713f"
+    },
+    {
+      "file": "app/contours/identity/reference_source.py",
+      "sha256": "42bc4f8796b44488d18fbbea4340b4720dcd044321e9811788f838f63f897fe5"
+    },
+    {
+      "file": "app/contours/identity/sampling_config.py",
+      "sha256": "33df04b5494d0da62ecc39cf9813e0975a8862977cfb2231a6624d1b118a2925"
+    },
+    {
+      "file": "app/contours/identity/score_contract.py",
+      "sha256": "7c93e402e3647c64b72e08bfe2b4d630821a37bf893a6619476bf491e69e6b98"
+    },
+    {
+      "file": "app/contours/identity/scrfd_adapter.py",
+      "sha256": "7e4fc9f1fe30c766ee764a90a61edf93f474fb9b480f9922389b272ca0c8391d"
+    },
+    {
+      "file": "app/contours/identity/scrfd_config.py",
+      "sha256": "cd316b7f2cb357056159ef109e33cd0ec98b2d6e6b8393554496d8b97a125c2f"
+    },
+    {
+      "file": "app/contours/identity/similarity.py",
+      "sha256": "b920db084ae85d991e81f5dce0401ac4f18a619f992b1f27b545d00789d10970"
+    },
+    {
+      "file": "app/contours/identity/temporal_sampling_config.py",
+      "sha256": "36a49b3ffbdc7b801cd47e037377c79fd68f7c9330c98524d10a864884a5c2e6"
+    },
+    {
+      "file": "app/contours/identity/threshold_calibration.py",
+      "sha256": "064186d71f8175375d230f2db9a849d828daadfdd7fdec8d59b31e23ce9a9e49"
+    },
+    {
+      "file": "app/contours/identity/video_decoder.py",
+      "sha256": "9dc506f5c1ca839f2b105b4f1718a52d9faef4a3638ef7a5b7b814fda611ed88"
+    },
+    {
+      "file": "app/common/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "app/common/errors.py",
+      "sha256": "b770478674f0ae7c571ee0151978f02787234db69d379fae51e82ce871b5c0e5"
+    },
+    {
+      "file": "configs/algorithms/descriptive_v0.example.yaml",
+      "sha256": "8f1a3b4ff99a36c806a8e20e50e10cd19b42b432514b88a6768629cd02b6d7d4"
+    },
+    {
+      "file": "configs/decision/thresholds_draft_v0.example.yaml",
+      "sha256": "8145f19167eca06c1a8b7d4f67491de89aa4081eb668cc258091b949a217178a"
+    },
+    {
+      "file": "configs/matching/median_v0.example.yaml",
+      "sha256": "defa9efc94fa247bece9ab15f44e11dbe9cb58975da3b8b9f8b159ac29354a91"
+    },
+    {
+      "file": "configs/models/encoder_onnx_v0.example.yaml",
+      "sha256": "5a581d3f3676ec2ca978a35d0cc74f9d53558cebc94439c72e8deee8632de95c"
+    },
+    {
+      "file": "configs/models/mbf_buffalo_sc.experimental.yaml",
+      "sha256": "a7a4681bb91a3571346e8e18ea2bf33a69f4365b14019f2ba0bca51b8048e6e9"
+    },
+    {
+      "file": "configs/models/minifasnetv2_2p7.experimental.yaml",
+      "sha256": "d1e1c4e3704872bd58739165709cddae2c35498cd9b2961b6ca605340e0fa787"
+    },
+    {
+      "file": "configs/models/pad_onnx_v0.example.yaml",
+      "sha256": "19ba1a02c03ebf5cb1b0fb1b77d98b0961bdcc7d9b42f43af52358f8712460bf"
+    },
+    {
+      "file": "configs/models/pad_temporal_onnx_v0.example.yaml",
+      "sha256": "f8923b585873e9fa084b6431287dbed753906e5d94764570fa7ad60033926c39"
+    },
+    {
+      "file": "configs/models/scrfd_500m_buffalo_sc.experimental.yaml",
+      "sha256": "439ccbec676e14694ac62e9f6e3095405306371f6775b6fbfb70eef6e5228981"
+    },
+    {
+      "file": "configs/models/scrfd_v0.example.yaml",
+      "sha256": "ff6bda29383e5acf4568bd88dd090d07a981ce7ff54d104841b4cbd661aa5d66"
+    },
+    {
+      "file": "configs/pad/pad_v0.example.yaml",
+      "sha256": "5b0c8c694be714d552fe207a25eb4315c625e68ddbc9b070cee1066cb5a22457"
+    },
+    {
+      "file": "configs/quality_profiles/face_selection_v0.example.yaml",
+      "sha256": "fc9f79f34ba64f11bc1640942b38e81e13db2275967632513849640b1c793a39"
+    },
+    {
+      "file": "configs/quality_profiles/frame_sampling_v0.example.yaml",
+      "sha256": "79983f1ed2b6c676e1763cce113d6e11deb5e4bc708f5a1e28c693f19b1a7cc9"
+    },
+    {
+      "file": "configs/quality_profiles/temporal_sampling_v0.example.yaml",
+      "sha256": "4086db08a08916bb086d9eb37d08a78ee4ca8e4ec59d5209a0e2f5446148e6a7"
+    },
+    {
+      "file": "configs/quality_profiles/video_quality_v1.example.yaml",
+      "sha256": "5a56e09d7c969109289195013dfa5460738849bb5df5b1fa1dd5ccbafd433ba1"
+    },
+    {
+      "file": "configs/retention/default.example.yaml",
+      "sha256": "21431185644f6190b0ef6eee0b0765b82b04f0beb4f07c615233e5e4ce5fe3df"
+    },
+    {
+      "file": "configs/routing/evidence_only_v0.example.yaml",
+      "sha256": "fd7c01b4f15c7516293ff18d9f50b2ad534409b8fb364b39a93ddd65aa50ff14"
+    }
+  ]
+}

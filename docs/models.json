@@ -1,0 +1,21 @@
+{
+  "project": "Portfolio-CV-MVP",
+  "baseline_commit": "bf037873bd24daa2f67f01d2366a9c14f1db1b27",
+  "models": [
+    {
+      "file": "det_500m.onnx",
+      "bytes": 2524817,
+      "sha256": "5e4447f50245bbd7966bd6c0fa52938c61474a04ec7def48753668a9d8b4ea3a"
+    },
+    {
+      "file": "w600k_mbf.onnx",
+      "bytes": 13616099,
+      "sha256": "9cc6e4a75f0e2bf0b1aed94578f144d15175f357bdc05e815e5c4a02b319eb4f"
+    },
+    {
+      "file": "minifasnetv2_2.7_80x80.onnx",
+      "bytes": 1743495,
+      "sha256": "8ea5552624053fef892a77e7d40b7ade37e996a94efdcbab352179cb9c46ae73"
+    }
+  ]
+}

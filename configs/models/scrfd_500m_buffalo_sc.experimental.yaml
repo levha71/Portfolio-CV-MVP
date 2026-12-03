@@ -1,0 +1,10 @@
+# Official buffalo_sc detector; public pretrained weight is research-only.
+# Bind the local file, SHA-256 and rights-review reference at runtime.
+profile_id: scrfd_500m_buffalo_sc
+version: 0.1.0
+status: experimental
+input_size: [640, 640]
+detection_threshold: 0.5
+nms_threshold: 0.4
+max_pre_nms_candidates: 5000
+max_model_bytes: 5000000
